@@ -9,6 +9,8 @@ Since 2016, I've worked on numerous build projects. My involvement has included 
 
 {{< detail-tag "Index" >}}
 
+[Porch Restoration](#porch-restoration-burlington-vermont)
+
 [Black Locust Deck](#black-locust-deck-south-burlington-vermont)
 
 [Sauna Builds](#savu-sauna-burlington-vermont)
@@ -24,6 +26,43 @@ Since 2016, I've worked on numerous build projects. My involvement has included 
 [Theatrical Carpentry](#theatrical-carpentry-vassar-college)
 
 {{< /detail-tag >}}
+
+### Porch Restoration, Burlington Vermont
+
+![Completed porch.](/images/build/porch/finished.jpg)
+
+My colleague and I had the opportunity to restore this dilapidated and sagging porch right in the heart of Burlington. 
+
+![A failed repair on one of the three piers.](/images/build/porch/bad_repair.jpg)
+
+Initially, the clients wanted us to fix this attempted repair to address the bounce in the deck and install new decking. 
+
+![A failing pier.](/images/build/porch/failing_post.jpg)
+
+Upon investigation, we quickly realized that the other two footings were also nearing failure, and they would have to be replaced as well.
+
+We informed the clients and provided an estimate that covered the worst case scenario--that we'd have to pour three new concrete footings, and demo and reframe the entire deck, before we could install the new decking. 
+
+![Failing deck structure.](/images/build/porch/oof.jpg)
+
+This image shows the framing around the failed repair pictured above after we demoed the decking. There is a lot going on in this image (a story in itself), but needless to say, there was a significant amount of rot in the framing and we determined that none of it was salvageable.
+
+This was not surprising, seeing as these thick beams suggest that the porch was likely framed as the house was first constructed in 1899. We hoped to save them, but this was not an option.
+
+
+![Newly framed deck structure.](/images/build/porch/deck_framed.jpg)
+
+We jacked up the porch from the roof line, poured 3 new concrete piers, and framed a new deck.
+
+![Stair framing over the existing concrete.](/images/build/porch/stair_framing.jpg)
+
+The clients also wanted to replace these concrete stairs which were out of level, not up to code, and ugly. Rather than spending a lot of time demoing and removing these stairs only to pour a new concrete pad to land new stringers on, I box-framed new stairs over the concrete, using concrete anchors and spacing the framing off the concrete with composite shims so that water wouldn't pool and rot out the framing.
+
+![Custom handrails.](/images/build/porch/handrail.jpg)
+
+We then installed cedar decking, and I fabricated these custom balustrades to match the original. I don't have a shaper, which was likely what they used to make the hand rail in the first place, so I used a table saw to cut three pieces to approximate the shapes, palm sanded them to round them out, and stacked them on top of each other to get a very close match!
+
+Despite needing to pour new piers and completely reframe the deck, we managed to come in under budget and provide the clients with a product they are immensely satisfied with.
 
 ### Black Locust Deck, South Burlington Vermont
 
