@@ -19,8 +19,8 @@ disableKinds = ["taxonomy", "term"]
     url = '/resume/'
     weight = 3
   [[menu.main]]
-    name = 'Education'
-    url = '/education'
+    name = 'Teaching'
+    url = '/teaching'
     weight = 4
   [[menu.main]]
     name = 'About'
